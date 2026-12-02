@@ -135,7 +135,7 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [Kodaps/dev-skills](https://github.com/Kodaps/dev-skills) - Skills for AI driven development  (7 months ago)
+- [Kodaps/dev-skills](https://github.com/Kodaps/dev-skills) - Skills for AI driven development  (8 months ago)
 
 #### 🌱 My latest projects
 
@@ -156,7 +156,7 @@
 
 #### 🔨 My recent Pull Requests
 
-- [Feat/journal skill and agent hosts](https://github.com/Kodaps/claude-obsidian/pull/1) on [Kodaps/claude-obsidian](https://github.com/Kodaps/claude-obsidian) (2 days ago)
+- [Feat/journal skill and agent hosts](https://github.com/Kodaps/claude-obsidian/pull/1) on [Kodaps/claude-obsidian](https://github.com/Kodaps/claude-obsidian) (3 days ago)
 - [Update instructions.md to specify the error](https://github.com/exercism/lua/pull/388) on [exercism/lua](https://github.com/exercism/lua) (3 years ago)
 
 
